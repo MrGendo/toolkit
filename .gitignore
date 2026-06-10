@@ -1,0 +1,32 @@
+# ===== 依赖 =====
+node_modules/
+
+# ===== 构建产物 =====
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# ===== 日志 / 临时文件 =====
+*.log
+*.local
+build-release.log
+
+# ===== 本地数据（绝不提交用户数据） =====
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Claude Code 个人本地配置 =====
+.claude/settings.local.json
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
